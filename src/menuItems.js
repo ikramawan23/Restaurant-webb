@@ -1,0 +1,60 @@
+const menuItems = [
+  {
+    name: 'Whipped ricotta',
+    category: 'Small plates',
+    description: 'Warm sourdough, local honey, cracked black pepper',
+    price: 14,
+    tag: 'A guest favorite',
+    image: 'photo-1481627834876-b7833e8f5570',
+  },
+  {
+    name: 'Charred carrots',
+    category: 'Small plates',
+    description: 'Labneh, toasted pistachio, mint, pomegranate',
+    price: 16,
+    tag: '',
+    image: 'photo-1447175008436-054170c2e979',
+  },
+  {
+    name: 'Wild mushroom pasta',
+    category: 'From the kitchen',
+    description: 'Hand-cut pappardelle, forest mushrooms, parmesan',
+    price: 28,
+    tag: 'House-made pasta',
+    image: 'photo-1473093295043-cdd812d0e601',
+  },
+  {
+    name: 'Crispy skin salmon',
+    category: 'From the kitchen',
+    description: 'Spring peas, lemon beurre blanc, garden herbs',
+    price: 32,
+    tag: '',
+    image: 'photo-1519708227418-c8fd9a32b7a2',
+  },
+  {
+    name: 'Roasted half chicken',
+    category: 'From the kitchen',
+    description: 'Garlic jus, crispy potatoes, seasonal greens',
+    price: 30,
+    tag: '',
+    image: 'photo-1532550907401-a500c9a57435',
+  },
+  {
+    name: 'Olive oil cake',
+    category: 'Something sweet',
+    description: 'Macerated berries, vanilla cream, citrus zest',
+    price: 12,
+    tag: 'A little sunshine',
+    image: 'photo-1578985545062-69928b1d9587',
+  },
+  {
+    name: 'Dark chocolate tart',
+    category: 'Something sweet',
+    description: 'Sea salt, crème fraîche, hazelnut praline',
+    price: 13,
+    tag: '',
+    image: 'photo-1488477181946-6428a0291777',
+  },
+]
+
+export default menuItems
